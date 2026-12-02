@@ -14,8 +14,6 @@ A small, dependency-free story game: type what your character does and Claude na
 
 **Save and resume** (stated 2026-11-19, [#2](https://github.com/UNKNOWN-X0/AI-RPG/issues/2)). A reload loses the adventure; save the story, never the key.
 
-**Tests in CI** (stated 2026-11-19, [#3](https://github.com/UNKNOWN-X0/AI-RPG/issues/3)). The workflow builds Jekyll and never runs the tests.
-
 ## Later
 
 **Streamed replies** (stated 2026-11-19, [#4](https://github.com/UNKNOWN-X0/AI-RPG/issues/4)). Show the narration as it arrives.
