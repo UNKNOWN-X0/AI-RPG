@@ -1,17 +1,17 @@
-# Graph Report - AI-RPG  (2026-11-19)
+# Graph Report - AI-RPG  (2026-12-02)
 
 ## Corpus Check
-- 13 files · ~3,724 words
+- 14 files · ~4,380 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 3 file(s) not represented in the graph (top: (none) 2, .css 1)
 
 ## Summary
-- 92 nodes · 96 edges · 12 communities (8 shown, 4 thin omitted)
+- 100 nodes · 103 edges · 13 communities (9 shown, 4 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 2 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a730ff6a`
+- Built from commit: `c40685e5`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -27,18 +27,19 @@
 - api.js
 - Game State
 - Project instructions
+- render.mjs
 
 ## God Nodes (most connected - your core abstractions)
 1. `Roadmap` - 6 edges
 2. `initGame()` - 5 edges
 3. `AI RPG Adventure page` - 5 edges
-4. `callClaudeAPI()` - 4 edges
-5. `saveApiKey()` - 4 edges
+4. `saveApiKey()` - 4 edges
+5. `callClaudeAPI()` - 4 edges
 6. `steps` - 4 edges
-7. `setupProviderPicker()` - 3 edges
-8. `showGameArea()` - 3 edges
-9. `el()` - 3 edges
-10. `sendPlayerAction()` - 3 edges
+7. `el()` - 3 edges
+8. `sendPlayerAction()` - 3 edges
+9. `setAdventureBusy()` - 3 edges
+10. `setupProviderPicker()` - 3 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `initGame()` --indirect_call--> `sendPlayerAction()`  [INFERRED]
@@ -53,7 +54,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (12 total, 4 thin omitted)
+## Communities (13 total, 4 thin omitted)
 
 ### Community 0 - "AI RPG Interface"
 Cohesion: 0.14
@@ -87,9 +88,13 @@ Nodes (6): Direction, Later, Next, Not planned, Now, Roadmap
 Cohesion: 0.53
 Nodes (5): activeProvider(), callAnthropic(), callClaudeAPI(), callOpenAICompatible(), PROVIDERS
 
+### Community 12 - "render.mjs"
+Cohesion: 0.25
+Nodes (3): { chromium }, require, root
+
 ## Knowledge Gaps
 - **5 isolated node(s):** `Player action input`, `Quick action buttons`, `Bracketed tags update player stats`, `Browser sends requests directly to Anthropic`, `Free-form player actions`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 49 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 56 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions

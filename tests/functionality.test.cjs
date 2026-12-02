@@ -354,3 +354,21 @@ test("a custom provider without an address is refused before any request", async
   await assert.rejects(call([]), /address and model/);
   assert.equal(called, false);
 });
+
+test("the page has share-preview tags whose image and icon files exist", () => {
+  const html = fs.readFileSync(base + "index.html", "utf8");
+  const meta = (key) => html.match(new RegExp(`<meta (?:property|name)="${key}" content="([^"]+)"`))?.[1];
+  const site = "https://unknown-x0.github.io/AI-RPG/";
+  assert.equal(meta("og:title"), "AI RPG Adventure");
+  assert.ok(meta("og:description"));
+  assert.ok(meta("description"));
+  assert.equal(meta("og:url"), site);
+  assert.equal(meta("twitter:card"), "summary_large_image");
+  const image = meta("og:image");
+  assert.ok(image.startsWith(site), "og:image must be an absolute URL on the live site");
+  const png = fs.readFileSync(base + image.slice(site.length));
+  assert.equal(png.readUInt32BE(16), Number(meta("og:image:width")));
+  assert.equal(png.readUInt32BE(20), Number(meta("og:image:height")));
+  const icon = html.match(/<link rel="icon" href="([^"]+)"/)[1];
+  assert.ok(fs.existsSync(base + icon), icon);
+});

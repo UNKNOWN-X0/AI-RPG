@@ -1,0 +1,109 @@
+<!doctype html>
+<!--
+  Source of the share preview card (og:image), rendered at 1200 × 630 to
+  assets/og-image.png. Regenerate after changing it:
+    node assets/og/render.mjs   (run from the project root)
+  Colours follow styles.css: the blue page gradient and the white panel.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Share card</title>
+    <style>
+      * {
+        margin: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+      }
+      .card {
+        position: absolute;
+        inset: 48px;
+        padding: 56px 64px;
+        background: white;
+        border-radius: 28px;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+        display: grid;
+        grid-template-columns: 1fr 360px;
+        gap: 48px;
+        align-items: center;
+      }
+      h1 {
+        color: #1e3c72;
+        font-size: 64px;
+        line-height: 1.05;
+        margin-bottom: 24px;
+      }
+      .lede {
+        color: #444;
+        font-size: 28px;
+        line-height: 1.35;
+        margin-bottom: 32px;
+      }
+      .stats {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .stats span {
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: #e3f2fd;
+        color: #1e3c72;
+        font-size: 20px;
+        font-weight: 600;
+      }
+      .story {
+        display: grid;
+        gap: 16px;
+        font-size: 20px;
+        line-height: 1.4;
+      }
+      .msg {
+        padding: 16px 20px;
+        border-radius: 14px;
+      }
+      .you {
+        background: #fff3e0;
+        border-left: 5px solid #ff9800;
+        color: #5d4037;
+      }
+      .dm {
+        background: #f3e5f5;
+        border-left: 5px solid #764ba2;
+        color: #333;
+        font-style: italic;
+      }
+      .tag {
+        font-style: normal;
+        font-weight: 700;
+        color: #7a4f00;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div>
+        <h1>🎮 AI RPG Adventure</h1>
+        <p class="lede">A fantasy adventure in your browser, with AI as the dungeon master. Type what you do; the story answers.</p>
+        <div class="stats">
+          <span>❤️ Health</span>
+          <span>⚔️ Attack</span>
+          <span>🛡️ Defense</span>
+          <span>🪙 Gold</span>
+        </div>
+      </div>
+      <div class="story" aria-hidden="true">
+        <div class="msg you">I search the old chest by the crypt door.</div>
+        <div class="msg dm">The lid groans open. Beneath the dust, coins glint in the torchlight. <span class="tag">[GOLD: +25]</span></div>
+        <div class="msg you">I take the coins and step into the crypt.</div>
+      </div>
+    </main>
+  </body>
+</html>

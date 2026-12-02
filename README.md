@@ -71,9 +71,14 @@ js/stats.js         Stat-tag parsing and display updates
 js/ui.js            Story messages and page startup
 tests/              Functionality tests (node --test)
 assets/preview.png  Screenshot for this README
+assets/og-image.png Share preview card (og:image), rendered from assets/og/card.html
+assets/og/          Card source and render.mjs; run node assets/og/render.mjs after editing
+assets/favicon.svg  Site icon
 ```
 
 The JavaScript files are classic scripts that share one page scope. Keep their loading order in `index.html` when adding or moving a module.
+
+The share preview tags in `index.html` use absolute URLs on the live site, so a fork hosted elsewhere should change `og:url` and `og:image`.
 
 ## Project documents
 
