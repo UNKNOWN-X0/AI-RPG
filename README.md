@@ -1,5 +1,6 @@
 # AI RPG Adventure
 
+[![Checks](https://github.com/UNKNOWN-X0/AI-RPG/actions/workflows/checks.yml/badge.svg)](https://github.com/UNKNOWN-X0/AI-RPG/actions/workflows/checks.yml)
 [![Live site](https://img.shields.io/badge/live%20site-GitHub%20Pages-2ea44f?logo=github)](https://unknown-x0.github.io/AI-RPG/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Anthropic API](https://img.shields.io/badge/AI-Anthropic%20API-D97757)](https://docs.anthropic.com/en/api/messages)
@@ -56,6 +57,8 @@ node --test tests/*.test.cjs
 ```
 
 The tests load the scripts against a fake page and a stubbed API, and check setup, turns, stat tags, retries, and error handling without network access.
+
+The [Checks workflow](.github/workflows/checks.yml) runs the same tests on every push and pull request. On `main`, once they pass, it publishes the site to GitHub Pages: the tracked page files only, without tests, docs, or graph data. There is no Jekyll step.
 
 ## Project structure
 
