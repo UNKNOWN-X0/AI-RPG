@@ -1,17 +1,17 @@
-# Graph Report - AI-RPG  (2026-12-02)
+# Graph Report - AI-RPG  (2026-12-08)
 
 ## Corpus Check
-- 14 files · ~4,380 words
+- 14 files · ~4,595 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 3 file(s) not represented in the graph (top: (none) 2, .css 1)
+- Unclassified: 4 file(s) not represented in the graph (top: (none) 3, .css 1)
 
 ## Summary
-- 100 nodes · 103 edges · 13 communities (9 shown, 4 thin omitted)
+- 124 nodes · 131 edges · 15 communities (12 shown, 3 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 2 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c40685e5`
+- Built from commit: `a73684a9`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -19,7 +19,7 @@
 - AI RPG Interface
 - DOM Bindings
 - API and Functionality Tests
-- Jekyll CI Workflow
+- checks.yml
 - adventure.js
 - setup.js
 - Roadmap
@@ -28,18 +28,20 @@
 - Game State
 - Project instructions
 - render.mjs
+- deploy
+- steps
 
 ## God Nodes (most connected - your core abstractions)
-1. `Roadmap` - 6 edges
-2. `initGame()` - 5 edges
-3. `AI RPG Adventure page` - 5 edges
-4. `saveApiKey()` - 4 edges
-5. `callClaudeAPI()` - 4 edges
-6. `steps` - 4 edges
-7. `el()` - 3 edges
-8. `sendPlayerAction()` - 3 edges
-9. `setAdventureBusy()` - 3 edges
-10. `setupProviderPicker()` - 3 edges
+1. `deploy` - 8 edges
+2. `steps` - 6 edges
+3. `steps` - 6 edges
+4. `Roadmap` - 6 edges
+5. `initGame()` - 5 edges
+6. `AI RPG Adventure page` - 5 edges
+7. `saveApiKey()` - 4 edges
+8. `callClaudeAPI()` - 4 edges
+9. `with` - 4 edges
+10. `on` - 4 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `initGame()` --indirect_call--> `sendPlayerAction()`  [INFERRED]
@@ -54,7 +56,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (13 total, 4 thin omitted)
+## Communities (15 total, 3 thin omitted)
 
 ### Community 0 - "AI RPG Interface"
 Cohesion: 0.14
@@ -68,9 +70,9 @@ Nodes (13): apiKeyInput, apiSetup, attackSpan, defenseSpan, gameArea, goldSpan, 
 Cohesion: 0.16
 Nodes (7): assert, el(), element(), fs, rpg(), { test }, vm
 
-### Community 3 - "Jekyll CI Workflow"
-Cohesion: 0.14
-Nodes (13): runs-on, steps, jobs, build, name, branches, branches, name (+5 more)
+### Community 3 - "checks.yml"
+Cohesion: 0.15
+Nodes (12): runs-on, jobs, checks, name, on, pull_request, push, workflow_dispatch (+4 more)
 
 ### Community 4 - "adventure.js"
 Cohesion: 0.83
@@ -88,23 +90,39 @@ Nodes (6): Direction, Later, Next, Not planned, Now, Roadmap
 Cohesion: 0.53
 Nodes (5): activeProvider(), callAnthropic(), callClaudeAPI(), callOpenAICompatible(), PROVIDERS
 
+### Community 11 - "Project instructions"
+Cohesion: 0.50
+Nodes (3): Agents, Project data, Project instructions
+
 ### Community 12 - "render.mjs"
 Cohesion: 0.25
 Nodes (3): { chromium }, require, root
 
+### Community 13 - "deploy"
+Cohesion: 0.15
+Nodes (13): cancel-in-progress, group, concurrency, environment, if, needs, permissions, runs-on (+5 more)
+
+### Community 14 - "steps"
+Cohesion: 0.24
+Nodes (11): steps, steps, ACTIONLINT, env, id, name, run, uses (+3 more)
+
 ## Knowledge Gaps
 - **5 isolated node(s):** `Player action input`, `Quick action buttons`, `Bracketed tags update player stats`, `Browser sends requests directly to Anthropic`, `Free-form player actions`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 56 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 69 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
+- **Why does `deploy` connect `deploy` to `checks.yml`, `steps`?**
+  _High betweenness centrality (0.053) - this node is a cross-community bridge._
 - **What connects `Player action input`, `Quick action buttons`, `Bracketed tags update player stats` to the rest of the system?**
   _5 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `AI RPG Interface` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
+- **Why does `jobs` connect `checks.yml` to `deploy`?**
+  _High betweenness centrality (0.039) - this node is a cross-community bridge._
 - **Should `DOM Bindings` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
-- **Should `Jekyll CI Workflow` be split into smaller, more focused modules?**
-  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
+- **Why does `steps` connect `steps` to `deploy`?**
+  _High betweenness centrality (0.024) - this node is a cross-community bridge._
