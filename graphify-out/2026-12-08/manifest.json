@@ -1,0 +1,116 @@
+{
+  "js/adventure.js": {
+    "mtime": 1793022928.5994983,
+    "seen": 1795076483.2086358,
+    "ast_hash": "61b848e18f3d0cbae8a29183968a85dc",
+    "semantic_hash": "61b848e18f3d0cbae8a29183968a85dc"
+  },
+  "js/api.js": {
+    "mtime": 1795078689.881785,
+    "seen": 1795079033.490187,
+    "ast_hash": "f39fe348ed5d66e8f8aaa7c37a5dd747",
+    "semantic_hash": ""
+  },
+  "js/dom.js": {
+    "mtime": 1792758084.5864975,
+    "seen": 1792798298.0234041,
+    "ast_hash": "38cb614211a70f437acf4271513da5d3",
+    "semantic_hash": "38cb614211a70f437acf4271513da5d3"
+  },
+  "js/setup.js": {
+    "mtime": 1795078723.5910275,
+    "seen": 1795079033.49019,
+    "ast_hash": "519f78d50c6fc82c647a9d561b808766",
+    "semantic_hash": ""
+  },
+  "js/state.js": {
+    "mtime": 1795078689.8820367,
+    "seen": 1795079033.4901912,
+    "ast_hash": "74c4c8a74fc09d65cd19533f70bd7f88",
+    "semantic_hash": ""
+  },
+  "js/stats.js": {
+    "mtime": 1792792104.9906776,
+    "seen": 1792798298.0234072,
+    "ast_hash": "f62b136890b2169afe0c6969188b03e6",
+    "semantic_hash": "f62b136890b2169afe0c6969188b03e6"
+  },
+  "js/ui.js": {
+    "mtime": 1792758084.5869274,
+    "seen": 1792798298.0234082,
+    "ast_hash": "0ae43188845163a63b44b2dc07945678",
+    "semantic_hash": "0ae43188845163a63b44b2dc07945678"
+  },
+  "tests/functionality.test.cjs": {
+    "mtime": 1796202434.3469899,
+    "seen": 1796400809.322952,
+    "ast_hash": "fe92b3fae303aca7acb3b54da6c4b249",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796202682.540849,
+    "seen": 1796400809.322954,
+    "ast_hash": "f7c5c792e70b3fbd4fc08accd2c93dc3",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1796202434.346501,
+    "seen": 1796400809.322957,
+    "ast_hash": "9e0bfc51fab6ed8d369b0dc9004b7e5c",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1793023758.0569742,
+    "seen": 1795076483.2086458,
+    "ast_hash": "7af4a07753df0476e10cf438ef59251d",
+    "semantic_hash": ""
+  },
+  "ROADMAP.md": {
+    "mtime": 1796202682.5414064,
+    "seen": 1796400809.322955,
+    "ast_hash": "8a59f3bdf2f5bb6bd1324886e3ed486f",
+    "semantic_hash": ""
+  },
+  "assets/preview.png": {
+    "mtime": 1795051214.4579465,
+    "seen": 1795076483.208651,
+    "ast_hash": "7941a5923cd781bf73e965e800aa6002",
+    "semantic_hash": ""
+  },
+  ".impeccable/config.json": {
+    "mtime": 1795076737.1320252,
+    "seen": 1795079033.490182,
+    "ast_hash": "db9fb95d16138d64c69dcf5585c1c535",
+    "semantic_hash": ""
+  },
+  "assets/og/render.mjs": {
+    "mtime": 1796202434.3408837,
+    "seen": 1796400809.322943,
+    "ast_hash": "be823191932ea3f91d832fb817d14887",
+    "semantic_hash": ""
+  },
+  "assets/og/card.html": {
+    "mtime": 1796202533.0171266,
+    "seen": 1796400809.322956,
+    "ast_hash": "3a59a9ae098f154c9247a4de59a72f04",
+    "semantic_hash": ""
+  },
+  "assets/favicon.svg": {
+    "mtime": 1796202434.3364708,
+    "seen": 1796400809.322958,
+    "ast_hash": "6bd3677a930a1184aae6fba67ab8a6e2",
+    "semantic_hash": ""
+  },
+  "assets/og-image.png": {
+    "mtime": 1796202533.0168777,
+    "seen": 1796400809.3229592,
+    "ast_hash": "74b9c001feaa28543a8fdead5b753e6e",
+    "semantic_hash": ""
+  },
+  ".github/workflows/checks.yml": {
+    "mtime": 1796202682.5404615,
+    "seen": 1796400809.322935,
+    "ast_hash": "0baf199c61534813193e5b825f0cb612",
+    "semantic_hash": ""
+  }
+}
