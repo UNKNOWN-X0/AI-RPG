@@ -1,17 +1,15 @@
-# Graph Report - AI-RPG  (2026-12-08)
+# Graph Report - AI-RPG  (2026-12-29)
 
 ## Corpus Check
-- 14 files · ~4,595 words
-- Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 4 file(s) not represented in the graph (top: (none) 3, .css 1)
+- cluster-only mode — file stats not available
 
 ## Summary
-- 124 nodes · 131 edges · 15 communities (12 shown, 3 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 2 edges (avg confidence: 0.85)
+- 128 nodes · 135 edges · 16 communities (12 shown, 4 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 2 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a73684a9`
+- Built from commit: `a5d08fa0`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -30,6 +28,7 @@
 - render.mjs
 - deploy
 - steps
+- Quick checks
 
 ## God Nodes (most connected - your core abstractions)
 1. `deploy` - 8 edges
@@ -56,7 +55,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (15 total, 3 thin omitted)
+## Communities (16 total, 4 thin omitted)
 
 ### Community 0 - "AI RPG Interface"
 Cohesion: 0.14
@@ -108,21 +107,21 @@ Nodes (11): steps, steps, ACTIONLINT, env, id, name, run, uses (+3 more)
 
 ## Knowledge Gaps
 - **5 isolated node(s):** `Player action input`, `Quick action buttons`, `Bracketed tags update player stats`, `Browser sends requests directly to Anthropic`, `Free-form player actions`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 69 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 70 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `deploy` connect `deploy` to `checks.yml`, `steps`?**
-  _High betweenness centrality (0.053) - this node is a cross-community bridge._
+  _High betweenness centrality (0.050) - this node is a cross-community bridge._
 - **What connects `Player action input`, `Quick action buttons`, `Bracketed tags update player stats` to the rest of the system?**
   _5 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `AI RPG Interface` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Why does `jobs` connect `checks.yml` to `deploy`?**
-  _High betweenness centrality (0.039) - this node is a cross-community bridge._
+  _High betweenness centrality (0.037) - this node is a cross-community bridge._
 - **Should `DOM Bindings` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Why does `steps` connect `steps` to `deploy`?**
-  _High betweenness centrality (0.024) - this node is a cross-community bridge._
+  _High betweenness centrality (0.023) - this node is a cross-community bridge._
