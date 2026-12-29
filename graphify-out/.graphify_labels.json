@@ -1,8 +1,1 @@
-{
-  "0": "AI RPG Interface",
-  "1": "DOM Bindings",
-  "2": "API and Functionality Tests",
-  "7": "Character Stats",
-  "8": "Story Messages",
-  "10": "Game State"
-}
+{"0": "AI RPG Interface", "1": "DOM Bindings", "2": "API and Functionality Tests", "3": "checks.yml", "4": "adventure.js", "5": "setup.js", "6": "Roadmap", "7": "Character Stats", "8": "Story Messages", "9": "api.js", "10": "Game State", "11": "Project instructions", "12": "render.mjs", "13": "deploy", "14": "steps", "15": "Quick checks"}

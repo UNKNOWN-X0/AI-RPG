@@ -53,12 +53,12 @@ The API key is kept in memory for the current page session and cleared when the 
 ## Tests
 
 ```sh
-node --test tests/*.test.cjs
+tests/quick.sh
 ```
 
-The tests load the scripts against a fake page and a stubbed API, and check setup, turns, stat tags, retries, and error handling without network access.
+It needs [Node.js](https://nodejs.org/) and runs two checks: the syntax of every file in `js/`, then the unit tests. The unit tests load the scripts against a fake page and a stubbed API, and check setup, turns, stat tags, retries, and error handling without network access. Each check prints PASS or FAIL with its time.
 
-The [Checks workflow](.github/workflows/checks.yml) runs the same tests on every push and pull request. On `main`, once they pass, it publishes the site to GitHub Pages: the tracked page files only, without tests, docs, or graph data. There is no Jekyll step.
+The [Checks workflow](.github/workflows/checks.yml) runs the same script on every pull request and every push to `main`. On `main`, once it passes, the workflow publishes the site to GitHub Pages: the tracked page files only, without tests, docs, or graph data. There is no Jekyll step.
 
 ## Project structure
 
@@ -72,7 +72,7 @@ js/adventure.js     Story requests, player turns, and loading state
 js/api.js           Provider presets and the Anthropic and OpenAI-style requests
 js/stats.js         Stat-tag parsing and display updates
 js/ui.js            Story messages and page startup
-tests/              Functionality tests (node --test)
+tests/              Quick check script and functionality tests (node --test)
 assets/preview.png  Screenshot for this README
 assets/og-image.png Share preview card (og:image), rendered from assets/og/card.html
 assets/og/          Card source and render.mjs; run node assets/og/render.mjs after editing
